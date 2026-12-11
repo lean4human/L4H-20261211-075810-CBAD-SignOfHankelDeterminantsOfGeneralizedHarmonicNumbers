@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "$n=0$ excluded (det $=h_0=0$). $\\alpha=0$ excluded.\n\nRetained upstream correspondence argument: harmH α j = sum_{k∈Icc 1 j} (k:ℝ)^(-α) is the generalized harmonic number with h_0=0 (empty Icc). Because k>=1, rpow causes no sign or zero issues. The proposition `∀ α > 0, ∀ n ≥ 1, 0 < (-1)^n * det(h_{i+j})_{0..n}` is exactly the corollary's statement, with no added or dropped hypotheses.",
+      "clause": "curated-target",
+      "conclusion": "$(-1)^n\\det(h_{i+j})_{0\\le i,j\\le n}>0$.\n\nRetained upstream correspondence argument: harmH α j = sum_{k∈Icc 1 j} (k:ℝ)^(-α) is the generalized harmonic number with h_0=0 (empty Icc). Because k>=1, rpow causes no sign or zero issues. The proposition `∀ α > 0, ∀ n ≥ 1, 0 < (-1)^n * det(h_{i+j})_{0..n}` is exactly the corollary's statement, with no added or dropped hypotheses.",
+      "definitions": "$h_j=\\sum_{k=1}^jk^{-\\alpha}$ (real power), $h_0=0$.\n\nRetained upstream correspondence argument: harmH α j = sum_{k∈Icc 1 j} (k:ℝ)^(-α) is the generalized harmonic number with h_0=0 (empty Icc). Because k>=1, rpow causes no sign or zero issues. The proposition `∀ α > 0, ∀ n ≥ 1, 0 < (-1)^n * det(h_{i+j})_{0..n}` is exactly the corollary's statement, with no added or dropped hypotheses.",
+      "dependencies": "Gamma-integral representation of $h_j$, positive definiteness of a Gram matrix, Schur complement.\n\nRetained upstream correspondence argument: harmH α j = sum_{k∈Icc 1 j} (k:ℝ)^(-α) is the generalized harmonic number with h_0=0 (empty Icc). Because k>=1, rpow causes no sign or zero issues. The proposition `∀ α > 0, ∀ n ≥ 1, 0 < (-1)^n * det(h_{i+j})_{0..n}` is exactly the corollary's statement, with no added or dropped hypotheses.",
+      "hypotheses": "$\\alpha>0$, $n\\ge1$.\n\nRetained upstream correspondence argument: harmH α j = sum_{k∈Icc 1 j} (k:ℝ)^(-α) is the generalized harmonic number with h_0=0 (empty Icc). Because k>=1, rpow causes no sign or zero issues. The proposition `∀ α > 0, ∀ n ≥ 1, 0 < (-1)^n * det(h_{i+j})_{0..n}` is exactly the corollary's statement, with no added or dropped hypotheses.",
+      "nonvacuity": "E.g. $\\alpha=1$, $n=1$: $\\det\\begin{pmatrix}0&1\\\\1&3/2\\end{pmatrix}=-1$, so $(-1)^1\\cdot(-1)=1>0$.\n\nRetained upstream correspondence argument: harmH α j = sum_{k∈Icc 1 j} (k:ℝ)^(-α) is the generalized harmonic number with h_0=0 (empty Icc). Because k>=1, rpow causes no sign or zero issues. The proposition `∀ α > 0, ∀ n ≥ 1, 0 < (-1)^n * det(h_{i+j})_{0..n}` is exactly the corollary's statement, with no added or dropped hypotheses.",
+      "quantifiers": "For every real $\\alpha>0$ and every integer $n\\ge1$.\n\nRetained upstream correspondence argument: harmH α j = sum_{k∈Icc 1 j} (k:ℝ)^(-α) is the generalized harmonic number with h_0=0 (empty Icc). Because k>=1, rpow causes no sign or zero issues. The proposition `∀ α > 0, ∀ n ≥ 1, 0 < (-1)^n * det(h_{i+j})_{0..n}` is exactly the corollary's statement, with no added or dropped hypotheses.",
+      "scope_and_credit": "Original curated target direct-f73acc238e92d66e3581047c / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted. Proved by Ma and Zhang. The conjecture is due to Z.-W. Sun. For order one, an exact evaluation was earlier given by Petrov (MathOverflow, Feb 16 2017), Cigler (Feb 17 2017, and preprint Theorem 4.1, eq. (4.2)) and Amdeberhan (Feb 18 2017).",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "99a09b198376ba0341c385d74c914e6a85578a0001da1f82a2448f0a2051a385",
+  "repository": "lean4human/L4H-20261211-075810-CBAD-SignOfHankelDeterminantsOfGeneralizedHarmonicNumbers",
+  "reviewer_operation": "site-review-BvW-6tp2pyo3kKYC509Yh5HX6QInXVGGCMr8fzE2YYE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Reused the existing Mathesis independent curation audit verbatim; no fresh model review. Catalog 06f7bc7ff7892fa3ef8573c3224944aaa9936ba6 prepared-batch/sun-a006077-hankel-determinants.json, original source dd24be4fada450288f7ec9c8c4bbfbae2ca6630f at quote_1: bytes 14680..14824 sha256 c68e0beed62cc9c4d417f1f5423ab29fe42dede1b430993cfbb47968ceeb55d4, Target a21323d6cd40159728bf20bf4b0fa377730eacb860588c389b686bbcc2971eb3. Upstream audit 9eaa1eff4c4b0fc98a156ca1bb6567bee166bb6f6640232895e392695dd44747. Source and Target bytes and bilingual statements match the receiver frozen version. Existing audit argument: harmH α j = sum_{k∈Icc 1 j} (k:ℝ)^(-α) is the generalized harmonic number with h_0=0 (empty Icc). Because k>=1, rpow causes no sign or zero issues. The proposition `∀ α > 0, ∀ n ≥ 1, 0 < (-1)^n * det(h_{i+j})_{0..n}` is exactly the corollary's statement, with no added or dropped hypotheses. The reading notes state the published plain-language wording of the curated motivation, contribution and credit; statements, Target and audit are unchanged.",
+  "source_digest": "e41f1b690b8f78e02df3827e5e1aca458d60791f882657b13393106b4dd5ef47",
+  "target_id": "proposition"
+}

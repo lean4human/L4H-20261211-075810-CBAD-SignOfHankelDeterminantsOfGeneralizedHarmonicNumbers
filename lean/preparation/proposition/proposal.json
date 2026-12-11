@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For real $\\alpha>0$ let $h_j=\\sum_{k=1}^j k^{-\\alpha}$, with $h_0=0$. Then for every integer $n\\ge1$, $(-1)^n\\det(h_{i+j})_{0\\le i,j\\le n}>0$.",
+      "id": "curated-target",
+      "lean_fragment": "import Mathlib\n\n-- Corollary (harmonic): h_j = ∑_{k=1}^{j} k^{-α} (real power), h_0 = 0 (empty sum).\nnoncomputable def harmH (α : ℝ) (j : ℕ) : ℝ :=\n  ∑ k ∈ Finset.Icc 1 j, (k : ℝ) ^ (-α)\n\ndef wishpool_target_prop : Prop :=\n  ∀ α : ℝ, 0 < α → ∀ n : ℕ, 1 ≤ n →\n    0 < (-1 : ℝ) ^ n * (Matrix.of fun i j : Fin (n + 1) => harmH α (i.val + j.val)).det\n",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-5f1fe62f8363da6996021058e2ffc8ed24c0a2cc",
+  "reading": {
+    "en": {
+      "contribution": "A gamma-integral representation writes the generalized harmonic numbers through moments of a positive measure. The determinant is then handled with a Gram-matrix positive-definiteness argument and a Schur complement, which fixes the sign: the determinant is positive when the matrix has an odd number of rows and negative when it has an even number of rows.",
+      "credit": "Proved by Ma and Zhang. The conjecture is due to Z.-W. Sun. For order one, an exact evaluation was earlier given by Petrov (MathOverflow, Feb 16 2017), Cigler (Feb 17 2017, and preprint Theorem 4.1, eq. (4.2)) and Amdeberhan (Feb 18 2017).",
+      "motivation": "This is the sign assertion of Sun's Conjecture 3.9(i) in arXiv:1308.2900v5, for harmonic-type numbers. The note proves it for all positive real orders.",
+      "statement": "For real $\\alpha>0$ let $h_j=\\sum_{k=1}^j k^{-\\alpha}$, with $h_0=0$. Then for every integer $n\\ge1$, $(-1)^n\\det(h_{i+j})_{0\\le i,j\\le n}>0$.",
+      "title": "Sign of Hankel determinants of generalized harmonic numbers"
+    },
+    "zh": {
+      "contribution": "利用 gamma 积分表示，把广义调和数写成某正测度的矩。再用 Gram 矩阵正定性论证和 Schur 补处理该行列式，从而确定符号：矩阵行数为奇数时行列式为正，为偶数时为负。",
+      "credit": "由 Ma 和 Zhang 证明。该猜想由 Z.-W. Sun 提出。一阶情形的精确求值先前已由 Petrov（MathOverflow，2017 年 2 月 16 日）、Cigler（2017 年 2 月 17 日，及预印本定理 4.1 式 (4.2)）和 Amdeberhan（2017 年 2 月 18 日）给出。",
+      "motivation": "这是 Sun 论文（arXiv:1308.2900v5）中猜想 3.9(i) 关于调和型数的符号断言。本文对所有正实数阶证明了它。",
+      "statement": "对实数 $\\alpha>0$，令 $h_j=\\sum_{k=1}^j k^{-\\alpha}$，$h_0=0$。则对每个整数 $n\\ge1$，$(-1)^n\\det(h_{i+j})_{0\\le i,j\\le n}>0$。",
+      "title": "广义调和数的 Hankel 行列式的符号"
+    }
+  },
+  "repository": "lean4human/L4H-20261211-075810-CBAD-SignOfHankelDeterminantsOfGeneralizedHarmonicNumbers",
+  "review_scope": {
+    "boundary_cases": "$n=0$ excluded (det $=h_0=0$). $\\alpha=0$ excluded.",
+    "correspondence": {
+      "conclusion": "$(-1)^n\\det(h_{i+j})_{0\\le i,j\\le n}>0$.",
+      "correspondence": "harmH α j = sum_{k∈Icc 1 j} (k:ℝ)^(-α) is the generalized harmonic number with h_0=0 (empty Icc). Because k>=1, rpow causes no sign or zero issues. The proposition `∀ α > 0, ∀ n ≥ 1, 0 < (-1)^n * det(h_{i+j})_{0..n}` is exactly the corollary's statement, with no added or dropped hypotheses.",
+      "definitions": "$h_j=\\sum_{k=1}^jk^{-\\alpha}$ (real power), $h_0=0$.",
+      "hypotheses": "$\\alpha>0$, $n\\ge1$.",
+      "reviewer": "site-review-BvW-6tp2pyo3kKYC509Yh5HX6QInXVGGCMr8fzE2YYE",
+      "scope": "Original curated target direct-f73acc238e92d66e3581047c / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+      "source_statement": "For real $\\alpha>0$ let $h_j=\\sum_{k=1}^j k^{-\\alpha}$, with $h_0=0$. Then for every integer $n\\ge1$, $(-1)^n\\det(h_{i+j})_{0\\le i,j\\le n}>0$."
+    },
+    "dependencies": "Gamma-integral representation of $h_j$, positive definiteness of a Gram matrix, Schur complement.",
+    "domains": "$\\alpha\\in\\mathbb R$, $n\\in\\mathbb N$.",
+    "nonvacuity": "E.g. $\\alpha=1$, $n=1$: $\\det\\begin{pmatrix}0&1\\\\1&3/2\\end{pmatrix}=-1$, so $(-1)^1\\cdot(-1)=1>0$.",
+    "preparer": "site-publication-5f1fe62f8363da6996021058e2ffc8ed24c0a2cc",
+    "reviewer": "site-review-BvW-6tp2pyo3kKYC509Yh5HX6QInXVGGCMr8fzE2YYE",
+    "source_sha256": "e41f1b690b8f78e02df3827e5e1aca458d60791f882657b13393106b4dd5ef47",
+    "target_digest": "a21323d6cd40159728bf20bf4b0fa377730eacb860588c389b686bbcc2971eb3"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Haobo Ma",
+      "Wenlin Zhang"
+    ],
+    "locator": "Manuscript lines 340–344",
+    "path": "README.md",
+    "prior_credit": "Proved by Ma and Zhang. The conjecture is due to Z.-W. Sun. For order one, an exact evaluation was earlier given by Petrov (MathOverflow, Feb 16 2017), Cigler (Feb 17 2017, and preprint Theorem 4.1, eq. (4.2)) and Amdeberhan (Feb 18 2017).",
+    "revision": "5f1fe62f8363da6996021058e2ffc8ed24c0a2cc",
+    "sha256": "e41f1b690b8f78e02df3827e5e1aca458d60791f882657b13393106b4dd5ef47"
+  },
+  "source_digest": "e41f1b690b8f78e02df3827e5e1aca458d60791f882657b13393106b4dd5ef47",
+  "sources": {
+    "README.md": {
+      "sha256": "e41f1b690b8f78e02df3827e5e1aca458d60791f882657b13393106b4dd5ef47"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\n-- Corollary (harmonic): h_j = ∑_{k=1}^{j} k^{-α} (real power), h_0 = 0 (empty sum).\nnoncomputable def harmH (α : ℝ) (j : ℕ) : ℝ :=\n  ∑ k ∈ Finset.Icc 1 j, (k : ℝ) ^ (-α)\n\ndef wishpool_target_prop : Prop :=\n  ∀ α : ℝ, 0 < α → ∀ n : ℕ, 1 ≤ n →\n    0 < (-1 : ℝ) ^ n * (Matrix.of fun i j : Fin (n + 1) => harmH α (i.val + j.val)).det\n",
+    "state": "preparing",
+    "target_digest": "a21323d6cd40159728bf20bf4b0fa377730eacb860588c389b686bbcc2971eb3"
+  },
+  "target_id": "proposition"
+}
