@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-075810-CBAD-SignOfHankelDeterminantsOfGeneralizedHarmonicNumbers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For real $\\alpha>0$ let $h_j=\\sum_{k=1}^j k^{-\\alpha}$, with $h_0=0$. Then for every integer $n\\ge1$, $(-1)^n\\det(h_{i+j})_{0\\le i,j\\le n}>0$.",
+          "title": "Sign of Hankel determinants of generalized harmonic numbers",
+          "value": "This is the sign assertion of Sun's Conjecture 3.9(i) in arXiv:1308.2900v5, for harmonic-type numbers. The note proves it for all positive real orders.\n\nA gamma-integral representation writes the generalized harmonic numbers through moments of a positive measure. The determinant is then handled with a Gram-matrix positive-definiteness argument and a Schur complement, which fixes the sign: the determinant is positive when the matrix has an odd number of rows and negative when it has an even number of rows."
+        },
+        "zh": {
+          "statement": "对实数 $\\alpha>0$，令 $h_j=\\sum_{k=1}^j k^{-\\alpha}$，$h_0=0$。则对每个整数 $n\\ge1$，$(-1)^n\\det(h_{i+j})_{0\\le i,j\\le n}>0$。",
+          "title": "广义调和数的 Hankel 行列式的符号",
+          "value": "这是 Sun 论文（arXiv:1308.2900v5）中猜想 3.9(i) 关于调和型数的符号断言。本文对所有正实数阶证明了它。\n\n利用 gamma 积分表示，把广义调和数写成某正测度的矩。再用 Gram 矩阵正定性论证和 Schur 补处理该行列式，从而确定符号：矩阵行数为奇数时行列式为正，为偶数时为负。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 340–344",
+        "path": "README.md",
+        "prior_credit": "Proved by Ma and Zhang. The conjecture is due to Z.-W. Sun. For order one, an exact evaluation was earlier given by Petrov (MathOverflow, Feb 16 2017), Cigler (Feb 17 2017, and preprint Theorem 4.1, eq. (4.2)) and Amdeberhan (Feb 18 2017).",
+        "revision": "5f1fe62f8363da6996021058e2ffc8ed24c0a2cc",
+        "sha256": "e41f1b690b8f78e02df3827e5e1aca458d60791f882657b13393106b4dd5ef47"
+      },
+      "state": "preparing",
+      "target_digest": "a21323d6cd40159728bf20bf4b0fa377730eacb860588c389b686bbcc2971eb3"
+    }
+  }
 }
