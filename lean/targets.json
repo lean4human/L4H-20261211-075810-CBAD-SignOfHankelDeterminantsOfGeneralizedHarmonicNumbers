@@ -24,6 +24,30 @@
           "value": "这是 Sun 论文（arXiv:1308.2900v5）中猜想 3.9(i) 关于调和型数的符号断言。本文对所有正实数阶证明了它。\n\n利用 gamma 积分表示，把广义调和数写成某正测度的矩。再用 Gram 矩阵正定性论证和 Schur 补处理该行列式，从而确定符号：矩阵行数为奇数时行列式为正，为偶数时为负。"
         }
       },
+      "review": {
+        "boundary_cases": "$n=0$ excluded (det $=h_0=0$). $\\alpha=0$ excluded.",
+        "correspondence": {
+          "conclusion": "$(-1)^n\\det(h_{i+j})_{0\\le i,j\\le n}>0$.",
+          "correspondence": "harmH α j = sum_{k∈Icc 1 j} (k:ℝ)^(-α) is the generalized harmonic number with h_0=0 (empty Icc). Because k>=1, rpow causes no sign or zero issues. The proposition `∀ α > 0, ∀ n ≥ 1, 0 < (-1)^n * det(h_{i+j})_{0..n}` is exactly the corollary's statement, with no added or dropped hypotheses.",
+          "definitions": "$h_j=\\sum_{k=1}^jk^{-\\alpha}$ (real power), $h_0=0$.",
+          "hypotheses": "$\\alpha>0$, $n\\ge1$.",
+          "reviewer": "site-review-BvW-6tp2pyo3kKYC509Yh5HX6QInXVGGCMr8fzE2YYE",
+          "scope": "Original curated target direct-f73acc238e92d66e3581047c / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "For real $\\alpha>0$ let $h_j=\\sum_{k=1}^j k^{-\\alpha}$, with $h_0=0$. Then for every integer $n\\ge1$, $(-1)^n\\det(h_{i+j})_{0\\le i,j\\le n}>0$."
+        },
+        "dependencies": "Gamma-integral representation of $h_j$, positive definiteness of a Gram matrix, Schur complement.",
+        "domains": "$\\alpha\\in\\mathbb R$, $n\\in\\mathbb N$.",
+        "evidence": {
+          "audit_sha256": "6ee50d0b216cf34aa255e2e6c7f4a297c28a4170ceeb6ee3d40edaafd24e1d40",
+          "owner_pull_request": 1,
+          "proposal_sha256": "99a09b198376ba0341c385d74c914e6a85578a0001da1f82a2448f0a2051a385"
+        },
+        "nonvacuity": "E.g. $\\alpha=1$, $n=1$: $\\det\\begin{pmatrix}0&1\\\\1&3/2\\end{pmatrix}=-1$, so $(-1)^1\\cdot(-1)=1>0$.",
+        "preparer": "site-publication-5f1fe62f8363da6996021058e2ffc8ed24c0a2cc",
+        "reviewer": "site-review-BvW-6tp2pyo3kKYC509Yh5HX6QInXVGGCMr8fzE2YYE",
+        "source_sha256": "e41f1b690b8f78e02df3827e5e1aca458d60791f882657b13393106b4dd5ef47",
+        "target_digest": "a21323d6cd40159728bf20bf4b0fa377730eacb860588c389b686bbcc2971eb3"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "5f1fe62f8363da6996021058e2ffc8ed24c0a2cc",
         "sha256": "e41f1b690b8f78e02df3827e5e1aca458d60791f882657b13393106b4dd5ef47"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a21323d6cd40159728bf20bf4b0fa377730eacb860588c389b686bbcc2971eb3"
     }
   }
